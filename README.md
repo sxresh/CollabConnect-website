@@ -6,16 +6,6 @@ CollabConnect is a modern web platform that connects users with local profession
 
 ---
 
-## 📸 Preview
-
-> Add screenshots here
-
-| Home Page | Professionals | Google Maps |
-|------------|---------------|-------------|
-| *(Screenshot)* | *(Screenshot)* | *(Screenshot)* |
-
----
-
 ## 🚀 Features
 
 - 🔍 Search professionals by name, title, or location
@@ -147,8 +137,6 @@ Optimized for:
 ## 👨‍💻 Developed By
 
 **Suresh**
-
-Electronics & Communication Engineering Student
 
 Passionate about building practical web applications that solve real-world problems.
 
